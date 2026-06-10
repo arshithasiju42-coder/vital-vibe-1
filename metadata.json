@@ -1,0 +1,6 @@
+{
+  "name": "VitalVibe",
+  "description": "An interactive nutrition, hydration, and activity companion designed for teens and young adults to customize goals, track food, view stats, and access smart recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
